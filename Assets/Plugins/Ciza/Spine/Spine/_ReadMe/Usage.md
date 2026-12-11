@@ -5,21 +5,6 @@
 > 讀者：Host。只寫怎麼安裝與呼叫本套件；內部結構與升級步驟見 `Feature/Architecture.md`。
 > 在 Host 的位置：`Library/PackageCache/com.ciza.spine@*/`，**唯讀**。要改套件請到 repo `Ciza2596/Spine`。
 
-## 目錄
-
-1. [概觀](#1-概觀)
-2. [必守規則](#2-必守規則)
-3. [Installer](#3-installer)
-4. [生命週期](#4-生命週期)
-5. [主要 API](#5-主要-api)
-6. [存讀檔](#6-存讀檔)
-7. [製作資料](#7-製作資料)
-8. [慣例](#8-慣例)
-9. [不要直接呼叫](#9-不要直接呼叫)
-10. [已知限制](#10-已知限制)
-
----
-
 ## 1. 概觀
 
 本套件是內嵌（vendored）的 Esoteric Software **spine-unity** runtime，加上一層小型 Ciza 擴充，用來手動驅動 `SkeletonAnimation`（依時間或正規化進度拖動）。
